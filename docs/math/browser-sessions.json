@@ -1,0 +1,59 @@
+[
+  {
+    "round": 1,
+    "types": [
+      "quantity",
+      "group-part",
+      "infer-groups",
+      "unit-quantity",
+      "remaining",
+      "whole-from-part",
+      "classify",
+      "mixed-picture",
+      "mixed-improper",
+      "improper-mixed"
+    ],
+    "written": [
+      1,
+      6
+    ]
+  },
+  {
+    "round": 2,
+    "types": [
+      "quantity",
+      "natural-improper",
+      "compare",
+      "number-line",
+      "inequality",
+      "group-part",
+      "infer-groups",
+      "unit-quantity",
+      "remaining",
+      "whole-from-part"
+    ],
+    "written": [
+      1,
+      6
+    ]
+  },
+  {
+    "round": 3,
+    "types": [
+      "quantity",
+      "quantity",
+      "quantity",
+      "classify",
+      "mixed-picture",
+      "mixed-improper",
+      "improper-mixed",
+      "group-part",
+      "infer-groups",
+      "unit-quantity"
+    ],
+    "written": [
+      1,
+      6
+    ]
+  }
+]

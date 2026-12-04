@@ -41,6 +41,7 @@ export function ExamSetupPage({
       <section className="setupIntro">
         <p className="eyebrow">실제 기출 풀이</p>
         <h1>공인중개사 2차 시험 대비 문제 풀이</h1>
+        <a href="/math/">초등 수학 · 하루 10문제 분수 단원평가</a>
         <p>제20회부터 제36회까지 실제 공개 기출만 섞어 출제합니다. 새 문제를 만들지 않고 문항과 보기 순서만 바꿉니다.</p>
       </section>
       <section className="roundPicker" aria-label="혼합 출제 기준">
